@@ -1,6 +1,6 @@
 [project]
 name = "codescape-bank-parse"
-version = "0.1.1"
+version = "0.1.2"
 description = "Scanner for different types of bank documents"
 readme = "README.md"
 authors = [
@@ -9,18 +9,18 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "codescape-shared-pie",
-    "pdfplumber>=0.11.10",
-    "pydantic>=2.13.5",
-    "pypdf>=6.19.0",
+    "pdfplumber>=0.11.11",
+    "pydantic>=2.14.0",
+    "pypdf>=7.0.0",
 ]
 
 [dependency-groups]
 dev = [
-    "mypy>=2.3.1",
-    "pre-commit>=4.6.2",
-    "pytest>=9.1.1",
+    "mypy>=2.5.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "reportlab>=5.0.1",                # Only used for E2E testing at this point
+    "reportlab>=5.2.0",                # Only used for E2E testing at this point
     "ruff>=0.16.5",
     "types-reportlab>=5.0.0.20260911",
 ]
